@@ -3,7 +3,7 @@ from shapes import *
 import pygame as pg
 import random, time
 
-#initialize pygame
+# initialize pygame
 pg.init()
 
 # define basic things like resolution, screen, clock, colours..
@@ -114,4 +114,5 @@ while True:
     #clock.tick(144)
 
 # exit at the end
+
 pg.quit()
